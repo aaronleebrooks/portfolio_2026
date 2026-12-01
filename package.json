@@ -16,7 +16,8 @@
     "lint:test": "eslint \"src/**/*.test.{ts,tsx}\"",
     "update:picross": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/update-picross-quest.ps1",
     "update:deduction": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/update-deduction-demo.ps1",
-    "update:deduction-writer": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/update-deduction-demo.ps1 -Name deduction_writer -Source C:/Users/pleas/projects/detective-game/build/writer/web -Message \"Update Deduction writer preview build\""
+    "update:deduction-writer": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/update-deduction-demo.ps1 -Name deduction_writer -Source C:/Users/pleas/projects/detective-game/build/writer/web -Message \"Update Deduction writer preview build\"",
+    "update:beazley": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/update-deduction-demo.ps1 -Name beazley_demo -Source C:/Users/pleas/projects/beazley-game/build/web -Message \"Update Beazley prototype web build\""
   },
   "license": "MIT",
   "engines": {
